@@ -97,8 +97,8 @@ public class EvolSex {
                         // sites.mortality();
                         if (t == 0 || ((t + 1) % run.printSteps) == 0) {
                             sites.findMaxFitness();
-                            System.out.format("  time = %d; metacommunity N = %d; absFit = %.2f; relFit = %.2f; pSex = %.2f%n",
-                            (t + 1), sites.metapopSize(), sites.absFitnessMean(), sites.relFitnessMean(), sites.pSex());
+                            // System.out.format("  time = %d; metacommunity N = %d; absFit = %.2f; relFit = %.2f; pSex = %.2f%n",
+                            // (t + 1), sites.metapopSize(), sites.absFitnessMean(), sites.relFitnessMean(), sites.pSex());
                             //                                        System.out.format("    migrationcounter = %s%n", Arrays.toString(sites.migrationCounter));
                         }
                         sites.contributionAdults();
